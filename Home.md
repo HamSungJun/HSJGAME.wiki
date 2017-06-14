@@ -30,6 +30,10 @@
 
 * 게임 시작음과 게임 배경음악을 삽입하여 플레이시 지루하지 않게 도움.
 
-### <플레이 스크린샷>
+### <전체 플레이 스크린샷>
  
 ![](http://i64.tinypic.com/30n9ax4.png)
+
+### <Control>
+
+![](http://i67.tinypic.com/2uonjvt.png)
