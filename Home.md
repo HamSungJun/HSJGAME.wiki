@@ -43,7 +43,7 @@
 ### <조작키>
 
 ![](http://i65.tinypic.com/2j31y8h.png)
-
+<br/><br/>
 ### <알고리즘 설명>
 
 ![](http://i68.tinypic.com/xqi0rc.png)
