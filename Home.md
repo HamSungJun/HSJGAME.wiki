@@ -34,6 +34,6 @@
  
 ![](http://i64.tinypic.com/30n9ax4.png)
 
-### <Controls>
+### <조작키>
 
 ![](http://i65.tinypic.com/2j31y8h.png)
