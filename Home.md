@@ -39,11 +39,11 @@
 ### <전체 플레이 스크린샷>
  
 ![](https://github.com/HamSungJun/HSJGAME/blob/master/HOTris/Wiki/Entire.PNG?raw=true)
-
+<br/><br/><br/><br/><br/><br/><br/><br/>
 ### <조작키>
 
 ![](http://i65.tinypic.com/2j31y8h.png)
-<br/><br/>
+
 ### <알고리즘 설명>
 
 ![](http://i68.tinypic.com/xqi0rc.png)
