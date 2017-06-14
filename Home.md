@@ -38,7 +38,7 @@
 
 ### <전체 플레이 스크린샷>
  
-![](http://i64.tinypic.com/30n9ax4.png)
+![](https://github.com/HamSungJun/HSJGAME/blob/master/HOTris/Wiki/Entire.PNG?raw=true)
 
 ### <조작키>
 
