@@ -35,11 +35,11 @@
 * 배경음악 ON/OFF 기능 구현 <br/>
 
 * 테트리스 블록 스킨 적용 구현 <br/>
-
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 ### <전체 플레이 스크린샷>
  
 ![](https://github.com/HamSungJun/HSJGAME/blob/master/HOTris/Wiki/Entire.PNG?raw=true)
-<br/><br/><br/><br/><br/><br/><br/><br/>
+
 ### <조작키>
 
 ![](http://i65.tinypic.com/2j31y8h.png)
