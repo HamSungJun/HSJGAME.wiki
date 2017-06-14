@@ -50,3 +50,9 @@
 ![](http://i68.tinypic.com/rj4hv4.png)
 
 
+
+### <업데이트>
+
+### 스킨기능 구현
+![](https://github.com/HamSungJun/HSJGAME/blob/master/HOTris/Wiki/Skin.PNG?raw=true)
+
