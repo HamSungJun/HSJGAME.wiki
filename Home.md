@@ -32,4 +32,4 @@
 
 ### <플레이 스크린샷>
  
-![](http://i63.tinypic.com/29dacus.png)
+![](http://i64.tinypic.com/30n9ax4.png)
