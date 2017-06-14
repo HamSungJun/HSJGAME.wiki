@@ -47,6 +47,7 @@
 ### <알고리즘 설명>
 
 ![](http://i68.tinypic.com/xqi0rc.png)
+<br/><br/><br/><br/><br/><br/><br/><br/>
 ![](http://i68.tinypic.com/rj4hv4.png)
 
 
